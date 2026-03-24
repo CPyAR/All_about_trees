@@ -1,0 +1,6 @@
+# .gitignore
+# security filter never uploads this files to the internet
+.env
+mysql_data/ #mysql_data/ ensures you only share the code to build the database, not the actual data inside it.
+vendor/
+.DS_Store
