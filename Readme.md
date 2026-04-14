@@ -16,6 +16,10 @@ It is intended for the dev team to use for local integration tests.
 3. **Access the app:**
     ```bash
     Go to http://localhost:8080
+4. **Vendor:**  
+   ```bash
+   The vendor folder can contain thousands of small files, making your repository unnecessarily heavy and slow to clone.
+
 ## Commands
 * Stop: **docker-compose stop**
 * Remove: **docker-compose down**
