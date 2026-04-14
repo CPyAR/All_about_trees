@@ -1,0 +1,118 @@
+
+macOS handles SSL automatically
+That doesn't happen with windows
+
+php -r 'print_r(curl_version());'
+Array
+(
+    [version_number] => 527104
+    [age] => 11
+    [features] => 1441744797
+    [feature_list] => Array
+        (
+            [AsynchDNS] => 1
+            [CharConv] =>
+            [Debug] =>
+            [GSS-Negotiate] =>
+            [IDN] => 1
+            [IPv6] => 1
+            [krb4] =>
+            [Largefile] => 1
+            [libz] => 1
+            [NTLM] => 1
+            [NTLMWB] =>
+            [SPNEGO] => 1
+            [SSL] => 1
+            [SSPI] =>
+            [TLS-SRP] => 1
+            [HTTP2] => 1
+            [GSSAPI] => 1
+            [KERBEROS5] => 1
+            [UNIX_SOCKETS] => 1
+            [PSL] =>
+            [HTTPS_PROXY] => 1
+            [MULTI_SSL] => 1
+            [BROTLI] => 1
+            [ALTSVC] => 1
+            [HTTP3] =>
+            [UNICODE] =>
+            [ZSTD] => 1
+            [HSTS] => 1
+            [GSASL] =>
+        )
+
+    [ssl_version_number] => 0
+    [version] => 8.11.0
+    [host] => aarch64-apple-darwin24.1.0
+    [ssl_version] => OpenSSL/3.4.0 (SecureTransport)
+    [libz_version] => 1.2.12
+    [protocols] => Array
+        (
+            [0] => dict
+            [1] => file
+            [2] => ftp
+            [3] => ftps
+            [4] => gopher
+            [5] => gophers
+            [6] => http
+            [7] => https
+            [8] => imap
+            [9] => imaps
+            [10] => ldap
+            [11] => ldaps
+            [12] => mqtt
+            [13] => pop3
+            [14] => pop3s
+            [15] => rtmp
+            [16] => rtmpe
+            [17] => rtmps
+            [18] => rtmpt
+            [19] => rtmpte
+            [20] => rtmpts
+            [21] => rtsp
+            [22] => scp
+            [23] => sftp
+            [24] => smb
+            [25] => smbs
+            [26] => smtp
+            [27] => smtps
+            [28] => telnet
+            [29] => tftp
+            [30] => ws
+            [31] => wss
+        )
+
+    [ares] =>
+    [ares_num] => 0
+    [libidn] =>
+    [iconv_ver_num] => 0
+    [libssh_version] => libssh2/1.11.1
+    [brotli_ver_num] => 16781312
+    [brotli_version] => brotli/1.1.0
+)
+
+
+#--------------------------------------------------------------
+API should not be in plain text in the code . environment variables.
+
+
+#supergloals _ $_SERVER
+// function die and dump
+
+function dd($value):
+
+{
+echo "<pre>";
+var_dump($_SERVER);
+echo "</pre>";
+die();
+}
+
+//-----------------
+if ($_SERVER['REQUEST_URI']=== '/') {echo ('bg-green-200 text-success');} else {echo('bg-gray-100');}
+
+// another way to code it
+// if truthy do this if not do that
+<?= echo $_SERVER['REQUEST_URI']=== '/'? 'bg-green-200 text-success':echo 'bg-gray-100';
+
+// https://www.youtube.com/watch?v=fw5ObX8P6as 10:44:11

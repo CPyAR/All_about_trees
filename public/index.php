@@ -1,11 +1,10 @@
 <?php
-echo "<h1>🚀 Docker Image Test: SUCCESS</h1>";
-echo "<p><strong>PHP Version:</strong> " . phpversion() . "</p>";
-echo "<p><strong>Server Software:</strong> " . $_SERVER['SERVER_SOFTWARE'] . "</p>";
+//APP_BASE_PATH or PROJECT_ROOT
+// Define the Master Root by going UP one level from the public folder
+define('MASTER_ROOT', realpath(__DIR__ . '/..') . DIRECTORY_SEPARATOR);
+require_once MASTER_ROOT .'src/functions.php';
+require_once 'router.php';
 
-// Test if your .env variables are reaching PHP
-echo "<p><strong>Database Host (from .env):</strong> " . (getenv('DB_HOST') ?: 'Not Found') . "</p>";
 
-// Test if your custom .ini is working
-echo "<p><strong>Display Errors (from .ini):</strong> " . ini_get('display_errors') . "</p>";
+require MASTER_ROOT .'src/views/index_view.php';
 
