@@ -20,6 +20,7 @@ It is intended for the dev team to use for local integration tests.
    ```bash
    The vendor folder can contain thousands of small files, making your repository unnecessarily heavy and slow to clone.
    Add it manually.
+   PHP: composer install
 ## Commands
 * Stop: **docker-compose stop**
 * Remove: **docker-compose down**
