@@ -19,7 +19,7 @@ It is intended for the dev team to use for local integration tests.
 4. **Vendor:**  
    ```bash
    The vendor folder can contain thousands of small files, making your repository unnecessarily heavy and slow to clone.
-
+   Add it manually.
 ## Commands
 * Stop: **docker-compose stop**
 * Remove: **docker-compose down**
